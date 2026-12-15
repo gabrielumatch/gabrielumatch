@@ -1,19 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="197" viewBox="0 0 350 197" role="img" aria-label="Most Used Languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="230" viewBox="0 0 410 230" role="img" aria-label="Most used languages">
 <style>
-  .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }
-  .label { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }
-  .value { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; }
-  .note  { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; opacity: .7; }
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 600; fill: #fe428e; letter-spacing: .3px; }
+  .label { font-size: 13px; fill: #a9a6c4; }
+  .value { font-size: 13px; font-weight: 700; fill: #f5f5f7; }
+  .big   { font-size: 22px; font-weight: 700; fill: #f5f5f7; }
+  .hero  { font-size: 52px; font-weight: 800; fill: #f5f5f7; }
+  .small { font-size: 11px; fill: #a9a6c4; }
+  .note  { font-size: 10px; fill: #5d5a7a; }
 </style>
-<rect x="0.5" y="0.5" rx="6" width="349" height="196" fill="#141321" stroke="#e4e2e2" stroke-opacity=".2"/>
-<text x="25" y="35" class="title">Most Used Languages</text>
-<clipPath id="bar"><rect x="25" y="52" width="300" height="8" rx="4"/></clipPath><g clip-path="url(#bar)"><rect x="25.00" y="52" width="166.04" height="8" fill="#3178c6"/><rect x="191.04" y="52" width="57.79" height="8" fill="#f1e05a"/><rect x="248.83" y="52" width="37.22" height="8" fill="#f34b7d"/><rect x="286.05" y="52" width="12.16" height="8" fill="#e34c26"/><rect x="298.21" y="52" width="7.78" height="8" fill="#F05138"/><rect x="305.99" y="52" width="7.15" height="8" fill="#3572A5"/><rect x="313.14" y="52" width="5.11" height="8" fill="#A97BFF"/><rect x="318.25" y="52" width="2.42" height="8" fill="#E3F171"/></g><circle cx="30" cy="81" r="5" fill="#3178c6"/><text x="41" y="85" class="label">TypeScript <tspan class="value">55.3%</tspan></text>
-<circle cx="180" cy="81" r="5" fill="#f1e05a"/><text x="191" y="85" class="label">JavaScript <tspan class="value">19.3%</tspan></text>
-<circle cx="30" cy="105" r="5" fill="#f34b7d"/><text x="41" y="109" class="label">C++ <tspan class="value">12.4%</tspan></text>
-<circle cx="180" cy="105" r="5" fill="#e34c26"/><text x="191" y="109" class="label">HTML <tspan class="value">4.1%</tspan></text>
-<circle cx="30" cy="129" r="5" fill="#F05138"/><text x="41" y="133" class="label">Swift <tspan class="value">2.6%</tspan></text>
-<circle cx="180" cy="129" r="5" fill="#3572A5"/><text x="191" y="133" class="label">Python <tspan class="value">2.4%</tspan></text>
-<circle cx="30" cy="153" r="5" fill="#A97BFF"/><text x="41" y="157" class="label">Kotlin <tspan class="value">1.7%</tspan></text>
-<circle cx="180" cy="153" r="5" fill="#E3F171"/><text x="191" y="157" class="label">Pascal <tspan class="value">0.8%</tspan></text>
-<text x="25" y="183" class="note">Public and private · updated 2026-12-15</text>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff8fbb"/><stop offset="1" stop-color="#fe428e"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" rx="10" width="409" height="229" fill="#141321" stroke="#2a2840"/>
+<text x="24" y="36" class="title">Most used languages</text>
+<text x="24" y="70" class="label">TypeScript</text><rect x="128" y="61" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="61" width="200.0" height="10" rx="5" fill="#3178c6"/><text x="386" y="70" class="value" text-anchor="end">55.3%</text>
+<text x="24" y="93" class="label">JavaScript</text><rect x="128" y="84" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="84" width="69.6" height="10" rx="5" fill="#f1e05a"/><text x="386" y="93" class="value" text-anchor="end">19.3%</text>
+<text x="24" y="116" class="label">C++</text><rect x="128" y="107" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="107" width="44.8" height="10" rx="5" fill="#f34b7d"/><text x="386" y="116" class="value" text-anchor="end">12.4%</text>
+<text x="24" y="139" class="label">HTML</text><rect x="128" y="130" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="130" width="14.7" height="10" rx="5" fill="#e34c26"/><text x="386" y="139" class="value" text-anchor="end">4.1%</text>
+<text x="24" y="162" class="label">Swift</text><rect x="128" y="153" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="153" width="9.4" height="10" rx="5" fill="#F05138"/><text x="386" y="162" class="value" text-anchor="end">2.6%</text>
+<text x="24" y="185" class="label">Python</text><rect x="128" y="176" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="176" width="8.6" height="10" rx="5" fill="#3572A5"/><text x="386" y="185" class="value" text-anchor="end">2.4%</text>
+<text x="24" y="212" class="note">Share of code in repositories I own or commit to · updated 2026-12-15</text>
 </svg>

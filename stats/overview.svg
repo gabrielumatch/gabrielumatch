@@ -1,19 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="425" height="298" viewBox="0 0 425 298" role="img" aria-label="Gabriel Cantarin&#x27;s GitHub Stats">
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="230" viewBox="0 0 410 230" role="img" aria-label="All-time GitHub stats">
 <style>
-  .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }
-  .label { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }
-  .value { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; }
-  .note  { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; opacity: .7; }
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 600; fill: #fe428e; letter-spacing: .3px; }
+  .label { font-size: 13px; fill: #a9a6c4; }
+  .value { font-size: 13px; font-weight: 700; fill: #f5f5f7; }
+  .big   { font-size: 22px; font-weight: 700; fill: #f5f5f7; }
+  .hero  { font-size: 52px; font-weight: 800; fill: #f5f5f7; }
+  .small { font-size: 11px; fill: #a9a6c4; }
+  .note  { font-size: 10px; fill: #5d5a7a; }
 </style>
-<rect x="0.5" y="0.5" rx="6" width="424" height="297" fill="#141321" stroke="#e4e2e2" stroke-opacity=".2"/>
-<text x="25" y="35" class="title">Gabriel Cantarin&#x27;s GitHub Stats</text>
-<text x="25" y="70" class="label">Contributions (last 12 months)</text><text x="400" y="70" class="value" text-anchor="end">7,301</text>
-<text x="25" y="96" class="label">Contributions (all time)</text><text x="400" y="96" class="value" text-anchor="end">10,756</text>
-<text x="25" y="122" class="label">Commits</text><text x="400" y="122" class="value" text-anchor="end">8,829</text>
-<text x="25" y="148" class="label">Issues</text><text x="400" y="148" class="value" text-anchor="end">195</text>
-<text x="25" y="174" class="label">Pull requests</text><text x="400" y="174" class="value" text-anchor="end">1,082</text>
-<text x="25" y="200" class="label">Code reviews</text><text x="400" y="200" class="value" text-anchor="end">563</text>
-<text x="25" y="226" class="label">Repositories (private)</text><text x="400" y="226" class="value" text-anchor="end">66 (40)</text>
-<text x="25" y="252" class="label">Repositories contributed to</text><text x="400" y="252" class="value" text-anchor="end">94</text>
-<text x="25" y="284" class="note">Public and private · updated 2026-12-15</text>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff8fbb"/><stop offset="1" stop-color="#fe428e"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" rx="10" width="409" height="229" fill="#141321" stroke="#2a2840"/>
+<text x="24" y="36" class="title">All-time stats</text>
+<rect x="24" y="62" width="114" height="58" rx="8" fill="#1d1b2e"/><text x="36" y="89" class="big">10,757</text><text x="36" y="107" class="small">Contributions</text>
+<rect x="148" y="62" width="114" height="58" rx="8" fill="#1d1b2e"/><text x="160" y="89" class="big">8,830</text><text x="160" y="107" class="small">Commits</text>
+<rect x="272" y="62" width="114" height="58" rx="8" fill="#1d1b2e"/><text x="284" y="89" class="big">1,082</text><text x="284" y="107" class="small">Pull requests</text>
+<rect x="24" y="130" width="114" height="58" rx="8" fill="#1d1b2e"/><text x="36" y="157" class="big">563</text><text x="36" y="175" class="small">Code reviews</text>
+<rect x="148" y="130" width="114" height="58" rx="8" fill="#1d1b2e"/><text x="160" y="157" class="big">66</text><text x="160" y="175" class="small">Repositories</text>
+<rect x="272" y="130" width="114" height="58" rx="8" fill="#1d1b2e"/><text x="284" y="157" class="big">94</text><text x="284" y="175" class="small">Contributed to</text>
+<text x="24" y="212" class="note">Public and private · 40 private repositories · updated 2026-12-15</text>
 </svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="326" viewBox="0 0 830 326" role="img" aria-label="7,006 contributions in the last 12 months">
+<style>
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif; }
+  .title { font-size: 15px; font-weight: 600; fill: #fe428e; letter-spacing: .3px; }
+  .label { font-size: 13px; fill: #a9a6c4; }
+  .value { font-size: 13px; font-weight: 700; fill: #f5f5f7; }
+  .big   { font-size: 22px; font-weight: 700; fill: #f5f5f7; }
+  .hero  { font-size: 52px; font-weight: 800; fill: #f5f5f7; }
+  .small { font-size: 11px; fill: #a9a6c4; }
+  .note  { font-size: 10px; fill: #5d5a7a; }
+</style>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff8fbb"/><stop offset="1" stop-color="#fe428e"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" rx="10" width="829" height="325" fill="#141321" stroke="#2a2840"/>
+<text x="28" y="40" class="title">Contributions in the last 12 months</text>
+<text x="26" y="100" class="hero">7,006</text>
+<text x="28" y="124" class="label">about 30 a day on the 237 days I contributed</text>
+<text x="430" y="62" class="small">Best day</text><text x="430" y="90" class="big">122</text><text x="430" y="108" class="small">Nov 18, 2026</text>
+<text x="560" y="62" class="small">Longest streak</text><text x="560" y="90" class="big">20 days</text><text x="560" y="108" class="small">in a row</text>
+<text x="690" y="62" class="small">Current streak</text><text x="690" y="90" class="big">2 days</text><text x="690" y="108" class="small">and counting</text>
+<line x1="28" x2="802" y1="268" y2="268" stroke="#5d5a7a" stroke-width="1"/>
+<path d="M35.0,268 V223.1 Q35.0,219.1 39.0,219.1 H81.5 Q85.5,219.1 85.5,223.1 V268 Z" fill="url(#accent)"><title>Jan 2026: 527</title></path>
+<text x="60.2" y="285" class="small" text-anchor="middle">Jan</text>
+<path d="M99.5,268 V248.1 Q99.5,244.1 103.5,244.1 H146.0 Q150.0,244.1 150.0,248.1 V268 Z" fill="url(#accent)"><title>Feb 2026: 258</title></path>
+<text x="124.8" y="285" class="small" text-anchor="middle">Feb</text>
+<path d="M164.0,268 V253.0 Q164.0,249.0 168.0,249.0 H210.5 Q214.5,249.0 214.5,253.0 V268 Z" fill="url(#accent)"><title>Mar 2026: 205</title></path>
+<text x="189.2" y="285" class="small" text-anchor="middle">Mar</text>
+<path d="M228.5,268 V213.4 Q228.5,209.4 232.5,209.4 H275.0 Q279.0,209.4 279.0,213.4 V268 Z" fill="url(#accent)"><title>Apr 2026: 631</title></path>
+<text x="253.8" y="285" class="small" text-anchor="middle">Apr</text>
+<path d="M293.0,268 V241.4 Q293.0,237.4 297.0,237.4 H339.5 Q343.5,237.4 343.5,241.4 V268 Z" fill="url(#accent)"><title>May 2026: 330</title></path>
+<text x="318.2" y="285" class="small" text-anchor="middle">May</text>
+<path d="M357.5,268 V259.2 Q357.5,255.2 361.5,255.2 H404.0 Q408.0,255.2 408.0,259.2 V268 Z" fill="url(#accent)"><title>Jun 2026: 138</title></path>
+<text x="382.8" y="285" class="small" text-anchor="middle">Jun</text>
+<path d="M422.0,268 V162.0 Q422.0,158.0 426.0,158.0 H468.5 Q472.5,158.0 472.5,162.0 V268 Z" fill="url(#accent)"><title>Jul 2026: 1,185</title></path>
+<text x="447.2" y="285" class="small" text-anchor="middle">Jul</text>
+<text x="447.2" y="151.0" class="value" text-anchor="middle">1,185</text>
+<path d="M486.5,268 V191.5 Q486.5,187.5 490.5,187.5 H533.0 Q537.0,187.5 537.0,191.5 V268 Z" fill="url(#accent)"><title>Aug 2026: 867</title></path>
+<text x="511.8" y="285" class="small" text-anchor="middle">Aug</text>
+<path d="M551.0,268 V176.1 Q551.0,172.1 555.0,172.1 H597.5 Q601.5,172.1 601.5,176.1 V268 Z" fill="url(#accent)"><title>Sep 2026: 1,033</title></path>
+<text x="576.2" y="285" class="small" text-anchor="middle">Sep</text>
+<path d="M615.5,268 V216.8 Q615.5,212.8 619.5,212.8 H662.0 Q666.0,212.8 666.0,216.8 V268 Z" fill="url(#accent)"><title>Oct 2026: 595</title></path>
+<text x="640.8" y="285" class="small" text-anchor="middle">Oct</text>
+<path d="M680.0,268 V195.8 Q680.0,191.8 684.0,191.8 H726.5 Q730.5,191.8 730.5,195.8 V268 Z" fill="url(#accent)"><title>Nov 2026: 821</title></path>
+<text x="705.2" y="285" class="small" text-anchor="middle">Nov</text>
+<path d="M744.5,268 V233.4 Q744.5,229.4 748.5,229.4 H791.0 Q795.0,229.4 795.0,233.4 V268 Z" fill="url(#accent)"><title>Dec 2026: 416</title></path>
+<text x="769.8" y="285" class="small" text-anchor="middle">Dec</text>
+<text x="28" y="310" class="note">Contributions per month, public and private · Dec is month to date · updated 2026-12-15</text>
+</svg>

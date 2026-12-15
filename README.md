@@ -31,9 +31,12 @@ I'm a passionate mobile developer dedicated to creating high-quality, innovative
 
 ## 📊 GitHub Stats
 
-<p>
-  <img src="stats/overview.svg" alt="Gabriel's GitHub stats, public and private"/>
-  <img src="stats/languages.svg" alt="Most used languages, public and private"/>
+<p align="center">
+  <img src="stats/contributions.svg" alt="Contributions per month in the last 12 months, public and private" width="100%"/>
+</p>
+<p align="center">
+  <img src="stats/overview.svg" alt="All-time GitHub stats, public and private" width="49%"/>
+  <img src="stats/languages.svg" alt="Most used languages, public and private" width="49%"/>
 </p>
 
 ## 🌐 Connect with Me
