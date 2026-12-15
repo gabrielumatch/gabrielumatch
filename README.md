@@ -14,6 +14,7 @@ dig into a framework's internals when the numbers don't add up.
 - **[Umatch](https://umatch.com.br)** · the dating app exclusively for university students.
 - **[Brie](https://itsbrie.com)** · dating that reads you across 17 dimensions and shows where two people are in sync, before the first date.
 - **[Primeira Mesa](https://primeiramesa.com.br)** · restaurants, hotels and experiences at up to 50% off, with cashback in over 100 cities.
+- **[Nudestarter](https://g1.globo.com/tecnologia/campus-party/2017/noticia/nudestarter-e-site-brasileiro-que-quer-organizar-vaquinhas-para-nudes.ghtml)** · crowdfunding where fans pool money to unlock nude photo shoots. Founded it and sold it; covered by G1 at Campus Party 2017.
 - **[Linguado](https://apps.apple.com/app/id1472635739)** · meet native speakers by language, nationality and location, with in-app translation.
 
 ## 🌍 Open source
