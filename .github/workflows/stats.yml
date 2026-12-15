@@ -21,7 +21,7 @@ jobs:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
       - name: Commit if changed
         run: |
-          git add stats
+          git add stats README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

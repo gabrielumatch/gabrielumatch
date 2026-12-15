@@ -1,20 +1,29 @@
 """Draws the profile's stats cards, counting private work too.
 
 Needs STATS_TOKEN: a token of the profile's owner with `repo` and `read:user`.
-Writes stats/overview.svg and stats/languages.svg. Only totals and language
-names leave the API: no repository name is written.
+Writes the cards in stats/ and the numbers between the stats markers in
+README.md, as text so they can be searched and read without the images. Only
+totals and language names leave the API: no repository name is written.
+
+With `user` scope it also keeps the profile bio's contribution count current;
+without it, the bio is left alone.
 """
 
 import datetime as dt
 import json
 import os
+import re
+import urllib.error
 import urllib.request
 from html import escape
 from pathlib import Path
 
 API = "https://api.github.com/graphql"
-OUT = Path(__file__).resolve().parent.parent / "stats"
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "stats"
+README = ROOT / "README.md"
 TOKEN = os.environ["STATS_TOKEN"]
+BIO = "Staff Engineer · AI products, backend and mobile · TypeScript, Python, Rust · {k}k+ contributions in the last year"
 # Languages counted as another: the C and BitBake files are C++ projects' code.
 ALIASES = {"C": "C++", "BitBake": "C++"}
 
@@ -311,6 +320,70 @@ def contributions(data: dict, updated: str) -> str:
     return card(FULL_W, 326, f"{fmt(total)} contributions in the last 12 months", "\n".join(body))
 
 
+def last_12_months(days: dict[str, int], today: dt.date) -> dict[str, int]:
+    y, m = today.year, today.month
+    for _ in range(11):
+        y, m = (y, m - 1) if m > 1 else (y - 1, 12)
+    first = dt.date(y, m, 1).isoformat()
+    return {d: c for d, c in days.items() if first <= d <= today.isoformat()}
+
+
+def top_languages(sizes: dict[str, int], n: int = 3) -> str:
+    names = [k for k, _ in sorted(sizes.items(), key=lambda kv: kv[1], reverse=True)[:n]]
+    return ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+
+
+def highlights(data: dict) -> str:
+    """The README's numbers, in HTML text rather than an image."""
+    t, today = data["totals"], dt.date.today()
+    window = last_12_months(data["days"], today)
+    total = sum(window.values())
+    active = sum(1 for c in window.values() if c)
+    longest, _ = streaks(data["days"], today)
+    b = lambda v: f"<b>{v}</b>"
+    lines = [
+        f"🔥 {b(fmt(total))} contributions in the last 12 months, on {b(active)} different days",
+        f"📦 {b(fmt(t['all']))} contributions all-time · {b(t['repos'])} repositories of my own "
+        f"({t['private_repos']} private) · {b(t['contributed_repos'])} contributed to",
+        f"💻 Mostly {b(top_languages(data['sizes']))} · longest streak {b(f'{longest} days')}",
+        f"<sub>Public and private work, updated {today.isoformat()}</sub>",
+    ]
+    return '<p align="center">\n  ' + "<br/>\n  ".join(lines) + "\n</p>"
+
+
+def write_readme(block: str) -> None:
+    text = README.read_text()
+    new, found = re.subn(
+        r"<!-- stats:start -->.*?<!-- stats:end -->",
+        lambda _: f"<!-- stats:start -->\n{block}\n<!-- stats:end -->",
+        text,
+        flags=re.S,
+    )
+    if not found:
+        raise RuntimeError("README.md has no stats markers")
+    README.write_text(new)
+
+
+def update_bio(data: dict) -> None:
+    window = last_12_months(data["days"], dt.date.today())
+    bio = BIO.format(k=sum(window.values()) // 1000)
+    req = urllib.request.Request(
+        "https://api.github.com/user",
+        data=json.dumps({"bio": bio}).encode(),
+        method="PATCH",
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "User-Agent": "profile-stats",
+            "Accept": "application/vnd.github+json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60):
+            print(f"bio: {bio}")
+    except urllib.error.HTTPError as e:
+        print(f"bio left as is ({e.code}: the token needs the user scope)")
+
+
 def main() -> None:
     data = collect()
     updated = dt.date.today().isoformat()
@@ -318,6 +391,8 @@ def main() -> None:
     (OUT / "contributions.svg").write_text(contributions(data, updated))
     (OUT / "overview.svg").write_text(overview(data, updated))
     (OUT / "languages.svg").write_text(languages(data, updated))
+    write_readme(highlights(data))
+    update_bio(data)
     print(json.dumps(data["totals"]))
 
 
