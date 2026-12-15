@@ -53,6 +53,7 @@ dig into a framework's internals when the numbers don't add up.
 
 <p>
   <a href="https://www.linkedin.com/in/gabrielcantarin"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="44"/></a>&nbsp;
+  <a href="https://x.com/gabrielcantarin"><img src="https://skillicons.dev/icons?i=twitter" alt="X (Twitter)" height="44"/></a>&nbsp;
   <a href="https://instagram.com/gabrielcantarin"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="44"/></a>&nbsp;
   <a href="mailto:gabriel@cantarin.com.br"><img src="https://skillicons.dev/icons?i=gmail" alt="Email gabriel@cantarin.com.br" height="44"/></a>
 </p>
