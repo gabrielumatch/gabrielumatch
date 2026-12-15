@@ -7,9 +7,9 @@
 </style>
 <rect x="0.5" y="0.5" rx="6" width="424" height="297" fill="#141321" stroke="#e4e2e2" stroke-opacity=".2"/>
 <text x="25" y="35" class="title">Gabriel Cantarin&#x27;s GitHub Stats</text>
-<text x="25" y="70" class="label">Contributions (last 12 months)</text><text x="400" y="70" class="value" text-anchor="end">7,300</text>
-<text x="25" y="96" class="label">Contributions (all time)</text><text x="400" y="96" class="value" text-anchor="end">10,755</text>
-<text x="25" y="122" class="label">Commits</text><text x="400" y="122" class="value" text-anchor="end">8,828</text>
+<text x="25" y="70" class="label">Contributions (last 12 months)</text><text x="400" y="70" class="value" text-anchor="end">7,301</text>
+<text x="25" y="96" class="label">Contributions (all time)</text><text x="400" y="96" class="value" text-anchor="end">10,756</text>
+<text x="25" y="122" class="label">Commits</text><text x="400" y="122" class="value" text-anchor="end">8,829</text>
 <text x="25" y="148" class="label">Issues</text><text x="400" y="148" class="value" text-anchor="end">195</text>
 <text x="25" y="174" class="label">Pull requests</text><text x="400" y="174" class="value" text-anchor="end">1,082</text>
 <text x="25" y="200" class="label">Code reviews</text><text x="400" y="200" class="value" text-anchor="end">563</text>
