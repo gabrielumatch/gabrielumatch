@@ -9,10 +9,12 @@ infrastructure that carry them, and the web and mobile apps people actually use.
 I care about systems that are fast, measured, and boring to operate, and I'll
 dig into a framework's internals when the numbers don't add up.
 
-## 🔨 What I'm building
+## 🔨 Products I've built
 
 - **[Umatch](https://umatch.com.br)** · the dating app exclusively for university students.
 - **[Brie](https://itsbrie.com)** · dating that reads you across 17 dimensions and shows where two people are in sync, before the first date.
+- **[Primeira Mesa](https://primeiramesa.com.br)** · restaurants, hotels and experiences at up to 50% off, with cashback in over 100 cities.
+- **[Linguado](https://apps.apple.com/app/id1472635739)** · meet native speakers by language, nationality and location, with in-app translation.
 
 ## 🌍 Open source
 
