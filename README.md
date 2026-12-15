@@ -1,33 +1,39 @@
-# Hello, I'm Gabriel Cantarin 👋
+# Gabriel Cantarin
 
-**Building amazing React Native projects!** 
+**Staff Engineer · AI products, from the model call to the app in your pocket**
 
-I'm a passionate mobile developer dedicated to creating high-quality, innovative applications using React Native and TypeScript. I thrive on transforming ideas into intuitive, performance-driven apps, always pushing the limits of design and technology.
+São Paulo · 18+ years shipping software
 
-## 🚀 Featured Projects
+I build products end to end: LLM-powered features and agents, the backends and
+infrastructure that carry them, and the web and mobile apps people actually use.
+I care about systems that are fast, measured, and boring to operate, and I'll
+dig into a framework's internals when the numbers don't add up.
 
-- **chain-of-responsability**  
-  A TypeScript implementation of the Chain of Responsibility design pattern, designed to create flexible and modular data flows.
+## 🔨 What I'm building
 
-- **native-wind**  
-  An integration of Tailwind CSS with React Native, enabling rapid development of beautifully styled, responsive interfaces.
+- **[Umatch](https://umatch.com.br)** · the dating app exclusively for university students.
+- **[Brie](https://itsbrie.com)** · dating that reads you across 17 dimensions and shows where two people are in sync, before the first date.
 
-- **shared-elements**  
-  A project focused on seamless transitions and animations that enhance the overall mobile user experience.
+## 🌍 Open source
 
-- **shit-app**  
-  An experimental project that challenges conventional development boundaries and sparks creative solutions.
+- **[Encore](https://github.com/encoredev/encore)** · found that the TypeScript and Python SDKs read Postgres rows one native call at a time ([#2706](https://github.com/encoredev/encore/issues/2706)), with a fix in [#2708](https://github.com/encoredev/encore/pull/2708) and [#2709](https://github.com/encoredev/encore/pull/2709). Batched reads are now in Encore: **up to 37× faster** reading 1,000 rows.
+- **[aiograpi](https://github.com/subzeroid/aiograpi) / [instagrapi](https://github.com/subzeroid/instagrapi)** · fixed web story location stickers without a name, shipped in [aiograpi #582](https://github.com/subzeroid/aiograpi/pull/582) and [instagrapi #2986](https://github.com/subzeroid/instagrapi/pull/2986). In review on [aiograpi-rest](https://github.com/subzeroid/aiograpi-rest): FastAPI 0.163 and aiograpi 2.x, plus private follower and following routes ([#80](https://github.com/subzeroid/aiograpi-rest/pull/80)–[#83](https://github.com/subzeroid/aiograpi-rest/pull/83)).
+- **[nestjs-redisx](https://github.com/nestjs-redisx/nestjs-redisx)** · NestJS 12 ESM support ([#17](https://github.com/nestjs-redisx/nestjs-redisx/issues/17)).
 
-- **flyff-brasil-app**  
-  An application tailored for the Flyff community in Brazil, blending entertainment with user-focused features.
+## ⚡ Featured
 
-- **tamagochi**  
-  A modern reinterpretation of the classic Tamagotchi, built with contemporary development practices.
+**[encorev2-benchmark](https://github.com/gabrielumatch/encorev2-benchmark)** · the same benchmarks in Go, Bun, Node, Python and Rust on Encore: HTTP, JSON, CPU, sorting, images and CRUD on Postgres, with a [live dashboard](https://gabrielumatch.github.io/encorev2-benchmark/).
 
-## 🛠 Technologies & Tools
+## 🧰 Stack
 
-- **Languages:** TypeScript, JavaScript, Python, PHP
-- **Frameworks:** React Native, Expo, Laravel, Django
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,bun,react,nextjs,python,go,rust,postgres,redis,docker,kubernetes,terraform,aws,gcp&perline=15" alt="TypeScript, Node.js, Bun, React, Next.js, Python, Go, Rust, Postgres, Redis, Docker, Kubernetes, Terraform, AWS, Google Cloud"/>
+</p>
+
+- **AI:** LLM-powered features and agents, from prompt to production.
+- **Backend:** TypeScript (Node, Bun, NestJS, Encore), Python (FastAPI, Django), Go, Rust.
+- **Apps:** React, Next.js, React Native and Expo.
+- **Infra & data:** Postgres, Redis, Docker, Kubernetes, Terraform, AWS and GCP.
 
 ## 📊 GitHub Stats
 
@@ -39,14 +45,10 @@ I'm a passionate mobile developer dedicated to creating high-quality, innovative
   <img src="stats/languages.svg" alt="Most used languages, public and private" width="49%"/>
 </p>
 
-## 🌐 Connect with Me
+## 🌐 Connect
 
-- **LinkedIn:** [Gabriel Cantarin](https://www.linkedin.com/in/gabrielcantarin)  
-- **GitHub:** [gabrielumatch](https://github.com/gabrielumatch)  
-- **Instagram:** [gabrielcantarin](https://instagram.com/gabrielcantarin)  
-- **Email:** [gabriel@cantarin.com.br](mailto:gabriel@cantarin.com.br)  
-- **Website:** [umatch.com.br](https://umatch.com.br)
-
----
-
-✨ _Crafting code with passion and creativity!_
+<p>
+  <a href="https://www.linkedin.com/in/gabrielcantarin"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="44"/></a>&nbsp;
+  <a href="https://instagram.com/gabrielcantarin"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="44"/></a>&nbsp;
+  <a href="mailto:gabriel@cantarin.com.br"><img src="https://skillicons.dev/icons?i=gmail" alt="Email gabriel@cantarin.com.br" height="44"/></a>
+</p>
