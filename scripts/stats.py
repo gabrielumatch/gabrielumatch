@@ -15,6 +15,8 @@ from pathlib import Path
 API = "https://api.github.com/graphql"
 OUT = Path(__file__).resolve().parent.parent / "stats"
 TOKEN = os.environ["STATS_TOKEN"]
+# Languages counted as another: the C and BitBake files are C++ projects' code.
+ALIASES = {"C": "C++", "BitBake": "C++"}
 
 
 def query(q: str, **variables) -> dict:
@@ -123,9 +125,10 @@ def collect() -> dict:
     for i in range(0, len(ids), 50):
         for repo in query(LANGS, ids=ids[i : i + 50])["nodes"]:
             for edge in (repo or {}).get("languages", {}).get("edges", []):
-                name = edge["node"]["name"]
+                name = ALIASES.get(edge["node"]["name"], edge["node"]["name"])
                 sizes[name] = sizes.get(name, 0) + edge["size"]
-                colors[name] = edge["node"]["color"] or "#8b949e"
+                if name == edge["node"]["name"] or name not in colors:
+                    colors[name] = edge["node"]["color"] or "#8b949e"
     return {"viewer": viewer, "totals": totals, "sizes": sizes, "colors": colors}
 
 

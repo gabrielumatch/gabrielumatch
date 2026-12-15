@@ -7,13 +7,13 @@
 </style>
 <rect x="0.5" y="0.5" rx="6" width="349" height="196" fill="#141321" stroke="#e4e2e2" stroke-opacity=".2"/>
 <text x="25" y="35" class="title">Most Used Languages</text>
-<clipPath id="bar"><rect x="25" y="52" width="300" height="8" rx="4"/></clipPath><g clip-path="url(#bar)"><rect x="25.00" y="52" width="166.04" height="8" fill="#3178c6"/><rect x="191.04" y="52" width="57.79" height="8" fill="#f1e05a"/><rect x="248.83" y="52" width="15.81" height="8" fill="#f34b7d"/><rect x="264.64" y="52" width="13.70" height="8" fill="#555555"/><rect x="278.34" y="52" width="12.16" height="8" fill="#e34c26"/><rect x="290.50" y="52" width="7.78" height="8" fill="#F05138"/><rect x="298.28" y="52" width="7.71" height="8" fill="#00bce4"/><rect x="305.99" y="52" width="7.15" height="8" fill="#3572A5"/></g><circle cx="30" cy="81" r="5" fill="#3178c6"/><text x="41" y="85" class="label">TypeScript <tspan class="value">55.3%</tspan></text>
+<clipPath id="bar"><rect x="25" y="52" width="300" height="8" rx="4"/></clipPath><g clip-path="url(#bar)"><rect x="25.00" y="52" width="166.04" height="8" fill="#3178c6"/><rect x="191.04" y="52" width="57.79" height="8" fill="#f1e05a"/><rect x="248.83" y="52" width="37.22" height="8" fill="#f34b7d"/><rect x="286.05" y="52" width="12.16" height="8" fill="#e34c26"/><rect x="298.21" y="52" width="7.78" height="8" fill="#F05138"/><rect x="305.99" y="52" width="7.15" height="8" fill="#3572A5"/><rect x="313.14" y="52" width="5.11" height="8" fill="#A97BFF"/><rect x="318.25" y="52" width="2.42" height="8" fill="#E3F171"/></g><circle cx="30" cy="81" r="5" fill="#3178c6"/><text x="41" y="85" class="label">TypeScript <tspan class="value">55.3%</tspan></text>
 <circle cx="180" cy="81" r="5" fill="#f1e05a"/><text x="191" y="85" class="label">JavaScript <tspan class="value">19.3%</tspan></text>
-<circle cx="30" cy="105" r="5" fill="#f34b7d"/><text x="41" y="109" class="label">C++ <tspan class="value">5.3%</tspan></text>
-<circle cx="180" cy="105" r="5" fill="#555555"/><text x="191" y="109" class="label">C <tspan class="value">4.6%</tspan></text>
-<circle cx="30" cy="129" r="5" fill="#e34c26"/><text x="41" y="133" class="label">HTML <tspan class="value">4.1%</tspan></text>
-<circle cx="180" cy="129" r="5" fill="#F05138"/><text x="191" y="133" class="label">Swift <tspan class="value">2.6%</tspan></text>
-<circle cx="30" cy="153" r="5" fill="#00bce4"/><text x="41" y="157" class="label">BitBake <tspan class="value">2.6%</tspan></text>
-<circle cx="180" cy="153" r="5" fill="#3572A5"/><text x="191" y="157" class="label">Python <tspan class="value">2.4%</tspan></text>
+<circle cx="30" cy="105" r="5" fill="#f34b7d"/><text x="41" y="109" class="label">C++ <tspan class="value">12.4%</tspan></text>
+<circle cx="180" cy="105" r="5" fill="#e34c26"/><text x="191" y="109" class="label">HTML <tspan class="value">4.1%</tspan></text>
+<circle cx="30" cy="129" r="5" fill="#F05138"/><text x="41" y="133" class="label">Swift <tspan class="value">2.6%</tspan></text>
+<circle cx="180" cy="129" r="5" fill="#3572A5"/><text x="191" y="133" class="label">Python <tspan class="value">2.4%</tspan></text>
+<circle cx="30" cy="153" r="5" fill="#A97BFF"/><text x="41" y="157" class="label">Kotlin <tspan class="value">1.7%</tspan></text>
+<circle cx="180" cy="153" r="5" fill="#E3F171"/><text x="191" y="157" class="label">Pascal <tspan class="value">0.8%</tspan></text>
 <text x="25" y="183" class="note">Public and private · updated 2026-12-15</text>
 </svg>
