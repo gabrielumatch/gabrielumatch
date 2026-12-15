@@ -14,14 +14,15 @@ dig into a framework's internals when the numbers don't add up.
 - **[Umatch](https://umatch.com.br)** · the dating app exclusively for university students.
 - **[Brie](https://itsbrie.com)** · dating that reads you across 17 dimensions and shows where two people are in sync, before the first date.
 - **[Primeira Mesa](https://primeiramesa.com.br)** · restaurants, hotels and experiences at up to 50% off, with cashback in over 100 cities.
-- **[Nudestarter](https://g1.globo.com/tecnologia/campus-party/2017/noticia/nudestarter-e-site-brasileiro-que-quer-organizar-vaquinhas-para-nudes.ghtml)** · crowdfunding where fans pool money to unlock nude photo shoots. Founded it and sold it; covered by G1 at Campus Party 2017.
-- **[Linguado](https://apps.apple.com/app/id1472635739)** · meet native speakers by language, nationality and location, with in-app translation.
+- **[Nudestarter](https://g1.globo.com/tecnologia/campus-party/2017/noticia/nudestarter-e-site-brasileiro-que-quer-organizar-vaquinhas-para-nudes.ghtml)** · crowdfunding where fans pool money to unlock nude photo shoots. Founded it and sold it.
+- **[Linguado](https://linguado.com)** · meet native speakers by language, nationality and location, with in-app translation.
 
 ## 🌍 Open source
 
-- **[Encore](https://github.com/encoredev/encore)** · found that the TypeScript and Python SDKs read Postgres rows one native call at a time ([#2706](https://github.com/encoredev/encore/issues/2706)), with a fix in [#2708](https://github.com/encoredev/encore/pull/2708) and [#2709](https://github.com/encoredev/encore/pull/2709). Batched reads are now in Encore: **up to 37× faster** reading 1,000 rows.
-- **[aiograpi](https://github.com/subzeroid/aiograpi) / [instagrapi](https://github.com/subzeroid/instagrapi)** · fixed web story location stickers without a name, shipped in [aiograpi #582](https://github.com/subzeroid/aiograpi/pull/582) and [instagrapi #2986](https://github.com/subzeroid/instagrapi/pull/2986). In review on [aiograpi-rest](https://github.com/subzeroid/aiograpi-rest): FastAPI 0.163 and aiograpi 2.x, plus private follower and following routes ([#80](https://github.com/subzeroid/aiograpi-rest/pull/80)–[#83](https://github.com/subzeroid/aiograpi-rest/pull/83)).
-- **[nestjs-redisx](https://github.com/nestjs-redisx/nestjs-redisx)** · NestJS 12 ESM support ([#17](https://github.com/nestjs-redisx/nestjs-redisx/issues/17)).
+- **[Encore](https://github.com/encoredev/encore)** · the backend framework that ships to your own cloud. I tracked down why its TypeScript and Python SDKs read Postgres slowly, and batched reads now make them **up to 37× faster**.
+- **[hot-updater](https://github.com/gronxb/hot-updater)** · self-hosted over-the-air updates for React Native, an open alternative to CodePush.
+- **[instagrapi](https://github.com/subzeroid/instagrapi) & [aiograpi](https://github.com/subzeroid/aiograpi)** · the Python libraries for Instagram's private API, sync and async, plus their REST server.
+- **[nestjs-redisx](https://github.com/nestjs-redisx/nestjs-redisx)** · a Redis toolkit for NestJS: caching, locks, rate limiting, pub/sub and more.
 
 ## ⚡ Featured
 
