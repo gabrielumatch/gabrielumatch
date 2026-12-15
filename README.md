@@ -31,9 +31,10 @@ I'm a passionate mobile developer dedicated to creating high-quality, innovative
 
 ## 📊 GitHub Stats
 
-[![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=gabrielumatch&show_icons=true&theme=radical&cache_seconds=3)](https://github.com/gabrielumatch)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielumatch&cache_seconds=3)](https://github.com/gabrielumatch/github-readme-stats)
+<p>
+  <img src="stats/overview.svg" alt="Gabriel's GitHub stats, public and private"/>
+  <img src="stats/languages.svg" alt="Most used languages, public and private"/>
+</p>
 
 ## 🌐 Connect with Me
 
