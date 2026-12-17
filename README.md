@@ -11,10 +11,10 @@ dig into a framework's internals when the numbers don't add up.
 
 <!-- stats:start -->
 <p align="center">
-  🔥 <b>7,059</b> contributions in the last 12 months, on <b>238</b> different days<br/>
-  📦 <b>10,810</b> contributions all-time · <b>66</b> repositories of my own (41 private) · <b>95</b> contributed to<br/>
+  🔥 <b>7,069</b> contributions in the last 12 months, on <b>239</b> different days<br/>
+  📦 <b>10,820</b> contributions all-time · <b>66</b> repositories of my own (41 private) · <b>95</b> contributed to<br/>
   💻 Mostly <b>TypeScript, Rust and JavaScript</b> · longest streak <b>20 days</b><br/>
-  <sub>Public and private work, updated 2026-12-16</sub>
+  <sub>Public and private work, updated 2026-12-17</sub>
 </p>
 <!-- stats:end -->
 
