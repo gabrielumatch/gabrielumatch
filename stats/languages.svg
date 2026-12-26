@@ -16,11 +16,11 @@
 </defs>
 <rect x="0.5" y="0.5" rx="10" width="409" height="229" fill="#141321" stroke="#2a2840"/>
 <text x="24" y="36" class="title">Most used languages</text>
-<text x="24" y="70" class="label">TypeScript</text><rect x="128" y="61" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="61" width="200.0" height="10" rx="5" fill="#3178c6"/><text x="386" y="70" class="value" text-anchor="end">42.7%</text>
+<text x="24" y="70" class="label">TypeScript</text><rect x="128" y="61" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="61" width="200.0" height="10" rx="5" fill="#3178c6"/><text x="386" y="70" class="value" text-anchor="end">42.8%</text>
 <text x="24" y="93" class="label">Rust</text><rect x="128" y="84" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="84" width="98.7" height="10" rx="5" fill="#dea584"/><text x="386" y="93" class="value" text-anchor="end">21.1%</text>
 <text x="24" y="116" class="label">JavaScript</text><rect x="128" y="107" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="107" width="67.3" height="10" rx="5" fill="#f1e05a"/><text x="386" y="116" class="value" text-anchor="end">14.4%</text>
 <text x="24" y="139" class="label">C++</text><rect x="128" y="130" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="130" width="43.6" height="10" rx="5" fill="#f34b7d"/><text x="386" y="139" class="value" text-anchor="end">9.3%</text>
 <text x="24" y="162" class="label">Python</text><rect x="128" y="153" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="153" width="14.1" height="10" rx="5" fill="#3572A5"/><text x="386" y="162" class="value" text-anchor="end">3.0%</text>
 <text x="24" y="185" class="label">HTML</text><rect x="128" y="176" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="176" width="13.5" height="10" rx="5" fill="#e34c26"/><text x="386" y="185" class="value" text-anchor="end">2.9%</text>
-<text x="24" y="212" class="note">Share of code in repositories I own or commit to · updated 2026-12-25</text>
+<text x="24" y="212" class="note">Share of code in repositories I own or commit to · updated 2026-12-26</text>
 </svg>
