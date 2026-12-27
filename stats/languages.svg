@@ -22,5 +22,5 @@
 <text x="24" y="139" class="label">C++</text><rect x="128" y="130" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="130" width="43.6" height="10" rx="5" fill="#f34b7d"/><text x="386" y="139" class="value" text-anchor="end">9.3%</text>
 <text x="24" y="162" class="label">Python</text><rect x="128" y="153" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="153" width="14.1" height="10" rx="5" fill="#3572A5"/><text x="386" y="162" class="value" text-anchor="end">3.0%</text>
 <text x="24" y="185" class="label">HTML</text><rect x="128" y="176" width="200" height="10" rx="5" fill="#1d1b2e"/><rect x="128" y="176" width="13.5" height="10" rx="5" fill="#e34c26"/><text x="386" y="185" class="value" text-anchor="end">2.9%</text>
-<text x="24" y="212" class="note">Share of code in repositories I own or commit to · updated 2026-12-26</text>
+<text x="24" y="212" class="note">Share of code in repositories I own or commit to · updated 2026-12-27</text>
 </svg>
