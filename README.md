@@ -14,7 +14,7 @@ dig into a framework's internals when the numbers don't add up.
   🔥 <b>7,096</b> contributions in the last 12 months, on <b>228</b> different days<br/>
   📦 <b>11,374</b> contributions all-time · <b>67</b> repositories of my own (42 private) · <b>96</b> contributed to<br/>
   💻 Mostly <b>TypeScript, Rust and JavaScript</b> · longest streak <b>20 days</b><br/>
-  <sub>Public and private work, updated 2027-01-01</sub>
+  <sub>Public and private work, updated 2027-01-02</sub>
 </p>
 <!-- stats:end -->
 
